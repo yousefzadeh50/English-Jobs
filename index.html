@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغتنامه جامع مشاغل انگلیسی-فارسی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --accent: #ff416c;
+            --success: #00b09b;
+            --warning: #ff8c00;
+            --dark: #2d3436;
+            --light: #f8f9fa;
+            --card-bg: #ffffff;
+            --gradient: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            --gradient-2: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+            --shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+        
+        body {
+            font-family: 'Vazirmatn', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            color: var(--dark);
+            min-height: 100vh;
+            padding-bottom: 100px;
+            overflow-x: hidden;
+            font-size: 14px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 35px 20px;
+            background: var(--gradient);
+            color: white;
+            border-radius: 20px;
+            margin-bottom: 35px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            animation: headerSlide 1s ease-out;
+        }
+        
+        @keyframes headerSlide {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+            position: relative;
+            font-weight: 700;
+            animation: titleGlow 3s infinite alternate;
+        }
+        
+        @keyframes titleGlow {
+            0% { text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2); }
+            100% { text-shadow: 0 0 15px rgba(255, 255, 255, 0.4), 1px 2px 4px rgba(0, 0, 0, 0.3); }
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.5;
+            position: relative;
+            font-weight: 400;
+        }
+        
+        /* Search Box */
+        .search-container {
+            max-width: 850px;
+            margin: 0 auto 40px;
+            position: relative;
+            animation: searchAppear 1s 0.5s both;
+        }
+        
+        @keyframes searchAppear {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .search-box {
+            width: 100%;
+            padding: 16px 25px 16px 60px;
+            font-size: 1.05rem;
+            border: none;
+            border-radius: 50px;
+            box-shadow: var(--shadow);
+            background-color: var(--card-bg);
+            transition: all 0.4s ease;
+            color: var(--dark);
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .search-box:focus {
+            outline: none;
+            box-shadow: 0 12px 30px rgba(106, 17, 203, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 25px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary);
+            font-size: 1.4rem;
+            transition: all 0.3s ease;
+        }
+        
+        .search-box:focus + .search-icon {
+            color: var(--accent);
+            transform: translateY(-50%) scale(1.1);
+        }
+        
+        /* Job Count */
+        .job-count {
+            text-align: center;
+            margin-bottom: 35px;
+            font-size: 1.1rem;
+            color: var(--primary);
+            background: linear-gradient(90deg, rgba(106, 17, 203, 0.1), rgba(37, 117, 252, 0.1));
+            padding: 12px 25px;
+            border-radius: 50px;
+            display: inline-block;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+            font-weight: 600;
+            animation: countPulse 2s infinite;
+        }
+        
+        @keyframes countPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Jobs Container */
+        .jobs-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 70px;
+        }
+        
+        /* Job Card */
+        .job-card {
+            background-color: var(--card-bg);
+            border-radius: 18px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+            transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border-top: 5px solid;
+            position: relative;
+            overflow: hidden;
+            animation: cardAppear 0.6s ease-out forwards;
+            opacity: 0;
+            cursor: pointer;
+        }
+        
+        @keyframes cardAppear {
+            to { opacity: 1; }
+        }
+        
+        .job-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .job-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .job-card:hover {
+            transform: translateY(-10px) scale(1.015);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        /* Different border colors for cards */
+        .job-card:nth-child(8n+1) { border-top-color: #6a11cb; }
+        .job-card:nth-child(8n+2) { border-top-color: #2575fc; }
+        .job-card:nth-child(8n+3) { border-top-color: #ff416c; }
+        .job-card:nth-child(8n+4) { border-top-color: #00b09b; }
+        .job-card:nth-child(8n+5) { border-top-color: #ff8c00; }
+        .job-card:nth-child(8n+6) { border-top-color: #8a2be2; }
+        .job-card:nth-child(8n+7) { border-top-color: #20b2aa; }
+        .job-card:nth-child(8n+8) { border-top-color: #ff6347; }
+        
+        .english-term {
+            font-size: 1.7rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.3;
+        }
+        
+        .persian-term {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-weight: 600;
+            border-bottom: 1px solid #f0f0f0;
+            padding-bottom: 12px;
+            line-height: 1.4;
+        }
+        
+        .more-details-btn {
+            background: linear-gradient(90deg, rgba(106, 17, 203, 0.1), rgba(37, 117, 252, 0.1));
+            color: var(--secondary);
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .more-details-btn:hover {
+            background: linear-gradient(90deg, rgba(106, 17, 203, 0.15), rgba(37, 117, 252, 0.15));
+            transform: translateY(-2px);
+            color: var(--primary);
+        }
+        
+        .more-details-btn i {
+            margin-left: 8px;
+            font-size: 1rem;
+        }
+        
+        .play-sound {
+            background: var(--gradient-2);
+            color: white;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            font-size: 1.2rem;
+            box-shadow: 0 6px 15px rgba(255, 65, 108, 0.25);
+            position: absolute;
+            bottom: 22px;
+            left: 22px;
+        }
+        
+        .play-sound:hover {
+            background: linear-gradient(135deg, #ff4b2b 0%, #ff416c 100%);
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 20px rgba(255, 65, 108, 0.35);
+        }
+        
+        /* Popup Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .modal-content {
+            background: white;
+            padding: 35px;
+            border-radius: 22px;
+            max-width: 580px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+            transform: scale(0.8);
+            transition: transform 0.4s ease;
+            position: relative;
+        }
+        
+        .modal-overlay.active .modal-content {
+            transform: scale(1);
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            background: var(--gradient-2);
+            color: white;
+            border: none;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .close-modal:hover {
+            transform: rotate(90deg);
+        }
+        
+        .modal-english {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .modal-persian {
+            font-size: 1.7rem;
+            color: var(--dark);
+            margin-bottom: 18px;
+            font-weight: 600;
+            border-bottom: 1px solid #f0f0f0;
+            padding-bottom: 12px;
+        }
+        
+        .modal-sentence-en {
+            font-size: 1.15rem;
+            color: var(--secondary);
+            margin-bottom: 12px;
+            font-style: italic;
+            line-height: 1.5;
+            font-family: 'Poppins', sans-serif;
+            text-align: left;
+            direction: ltr;
+        }
+        
+        .modal-sentence-fa {
+            font-size: 1.05rem;
+            color: #555;
+            margin-bottom: 22px;
+            line-height: 1.5;
+            border-right: 3px solid var(--accent);
+            padding-right: 12px;
+        }
+        
+        .modal-pronunciation {
+            background: linear-gradient(90deg, rgba(106, 17, 203, 0.08), rgba(37, 117, 252, 0.08));
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            color: var(--secondary);
+            font-weight: 500;
+            direction: ltr;
+            text-align: left;
+        }
+        
+        /* No Results */
+        .no-results {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 50px;
+            font-size: 1.3rem;
+            color: var(--dark);
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        /* Designer Footer - Smaller */
+        .designer-footer {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: center;
+            z-index: 100;
+            animation: float 6s ease-in-out infinite;
+            border: 1px solid rgba(106, 17, 203, 0.08);
+            transition: all 0.4s ease;
+            backdrop-filter: blur(8px);
+            max-width: 280px;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .designer-footer:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .designer-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary);
+            margin-left: 12px;
+            box-shadow: 0 6px 15px rgba(106, 17, 203, 0.2);
+        }
+        
+        .designer-info {
+            flex: 1;
+        }
+        
+        .designer-title {
+            font-size: 0.75rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 3px;
+            letter-spacing: 0.5px;
+        }
+        
+        .designer-name {
+            font-size: 1.1rem;
+            color: var(--dark);
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .jobs-container {
+                grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .jobs-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .search-box {
+                padding: 14px 22px 14px 55px;
+                font-size: 1rem;
+            }
+            
+            .search-icon {
+                left: 22px;
+                font-size: 1.2rem;
+            }
+            
+            .designer-footer {
+                left: 50%;
+                transform: translateX(-50%);
+                max-width: 85%;
+                bottom: 15px;
+                animation: none;
+                padding: 12px;
+            }
+            
+            .designer-footer:hover {
+                transform: translateX(-50%) translateY(-3px) scale(1.02);
+            }
+            
+            .designer-image {
+                width: 55px;
+                height: 55px;
+                margin-left: 10px;
+            }
+            
+            .designer-name {
+                font-size: 1rem;
+            }
+            
+            .designer-title {
+                font-size: 0.7rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .job-card {
+                padding: 18px;
+            }
+            
+            .english-term {
+                font-size: 1.5rem;
+            }
+            
+            .persian-term {
+                font-size: 1.3rem;
+            }
+            
+            .designer-footer {
+                flex-direction: column;
+                text-align: center;
+                padding: 12px;
+            }
+            
+            .designer-image {
+                margin-left: 0;
+                margin-bottom: 10px;
+                width: 50px;
+                height: 50px;
+            }
+            
+            .modal-content {
+                padding: 25px;
+            }
+            
+            .modal-english {
+                font-size: 1.7rem;
+            }
+            
+            .modal-persian {
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* Adjust animation delays for cards */
+        .job-card:nth-child(1) { animation-delay: 0.05s; }
+        .job-card:nth-child(2) { animation-delay: 0.1s; }
+        .job-card:nth-child(3) { animation-delay: 0.15s; }
+        .job-card:nth-child(4) { animation-delay: 0.2s; }
+        .job-card:nth-child(5) { animation-delay: 0.25s; }
+        .job-card:nth-child(6) { animation-delay: 0.3s; }
+        .job-card:nth-child(7) { animation-delay: 0.35s; }
+        .job-card:nth-child(8) { animation-delay: 0.4s; }
+        .job-card:nth-child(9) { animation-delay: 0.45s; }
+        .job-card:nth-child(10) { animation-delay: 0.5s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-briefcase"></i> English-Farsi Job Dictionary</h1>
+            <p class="subtitle">لغتنامه جامع مشاغل انگلیسی به فارسی با توضیحات تکمیلی - بیش از 200 شغل مختلف</p>
+        </header>
+        
+        <div class="search-container">
+            <div class="search-icon">
+                <i class="fas fa-search"></i>
+            </div>
+            <input type="text" id="searchInput" class="search-box" placeholder="جستجوی نام شغل به انگلیسی یا فارسی...">
+        </div>
+        
+        <div style="text-align: center;">
+            <div class="job-count" id="jobCount">در حال بارگذاری مشاغل...</div>
+        </div>
+        
+        <div class="jobs-container" id="jobsContainer">
+            <!-- Job cards will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <!-- Modal Popup -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-english" id="modalEnglish"></div>
+            <div class="modal-persian" id="modalPersian"></div>
+            <div class="modal-sentence-en" id="modalSentenceEn"></div>
+            <div class="modal-sentence-fa" id="modalSentenceFa"></div>
+            <div class="modal-pronunciation" id="modalPronunciation"></div>
+            <button class="play-sound" id="modalPlaySound">
+                <i class="fas fa-play"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Designer Footer - Smaller -->
+    <div class="designer-footer">
+        <img src="https://s34.picofile.com/file/8488183492/2.png" alt="Designer" class="designer-image">
+        <div class="designer-info">
+            <div class="designer-title">طراح و توسعه‌دهنده</div>
+            <div class="designer-name">A.R. Yousefzadeh</div>
+        </div>
+    </div>
+
+    <script>
+        // تمام مشاغل از فایل ارسالی
+        const jobsData = [
+            // اقتصاد و تجارت
+            { english: "Accountant", persian: "حسابدار", category: "اقتصاد و تجارت" },
+            { english: "Actuary", persian: "آمارگیر", category: "اقتصاد و تجارت" },
+            { english: "Advertising executive", persian: "مجری تبلیغاتی", category: "اقتصاد و تجارت" },
+            { english: "Bank clerk", persian: "کارمند بانک", category: "اقتصاد و تجارت" },
+            { english: "Bank manager", persian: "مدیر بانک", category: "اقتصاد و تجارت" },
+            { english: "Boss", persian: "رییس", category: "اقتصاد و تجارت" },
+            { english: "Businessman/ Businesswoman", persian: "تاجر", category: "اقتصاد و تجارت" },
+            { english: "Economist", persian: "اقتصاددان", category: "اقتصاد و تجارت" },
+            { english: "Financial advisor", persian: "مشاور مالی", category: "اقتصاد و تجارت" },
+            { english: "Health and Safety Executive", persian: "مامور ایمنی و بهداشت", category: "اقتصاد و تجارت" },
+            { english: "HR manager", persian: "مدیر نیروی انسانی", category: "اقتصاد و تجارت" },
+            { english: "Insurance broker", persian: "کارگزار بیمه", category: "اقتصاد و تجارت" },
+            { english: "PA (personal assistant)", persian: "دستیار شخصی", category: "اقتصاد و تجارت" },
+            { english: "Investment analyst", persian: "تحلیلگر سرمایه گذاری", category: "اقتصاد و تجارت" },
+            { english: "Project manager", persian: "مدیر پروژه", category: "اقتصاد و تجارت" },
+            { english: "Marketing director/ Marketing manager", persian: "مدیر بازاریابی", category: "اقتصاد و تجارت" },
+            { english: "Management consultant", persian: "مشاور مدیریتی", category: "اقتصاد و تجارت" },
+            { english: "Manager", persian: "مدیر", category: "اقتصاد و تجارت" },
+            { english: "Receptionist", persian: "مسئول پذیرش", category: "اقتصاد و تجارت" },
+            { english: "Recruitment consultant", persian: "مشاور استخدام", category: "اقتصاد و تجارت" },
+            { english: "Sales rep (sales representative)", persian: "نماینده فروش", category: "اقتصاد و تجارت" },
+            { english: "Salesman / saleswoman / salesperson", persian: "فروشنده", category: "اقتصاد و تجارت" },
+            { english: "Secretary", persian: "منشی", category: "اقتصاد و تجارت" },
+            { english: "Stockbroker", persian: "کارگزار سهام", category: "اقتصاد و تجارت" },
+            { english: "Banker", persian: "بانکدار", category: "اقتصاد و تجارت" },
+            { english: "Employee", persian: "کارمند", category: "اقتصاد و تجارت" },
+            { english: "Financial manager", persian: "مدیر مالی", category: "اقتصاد و تجارت" },
+            { english: "Company secretary", persian: "منشی شرکت", category: "اقتصاد و تجارت" },
+            { english: "Telemarketer", persian: "بازاریاب تلفنی", category: "اقتصاد و تجارت" },
+            { english: "Administrative assistant", persian: "معاون اداری", category: "اقتصاد و تجارت" },
+            { english: "Tax collector", persian: "مامور مالیات", category: "اقتصاد و تجارت" },
+            { english: "Finance director", persian: "مدیر امور مالی", category: "اقتصاد و تجارت" },
+            { english: "Marketing manager", persian: "مدیر بازاریابی", category: "اقتصاد و تجارت" },
+            { english: "Division manager", persian: "مدیر بخش", category: "اقتصاد و تجارت" },
+            { english: "Budget director", persian: "مدیر بودجه", category: "اقتصاد و تجارت" },
+            { english: "Treasurer", persian: "خزانه دار", category: "اقتصاد و تجارت" },
+            { english: "CEO (chief executive officer)", persian: "مدیر عامل", category: "اقتصاد و تجارت" },
+            { english: "Financier", persian: "کارشناس امور مالی", category: "اقتصاد و تجارت" },
+            
+            // فناوری اطلاعات
+            { english: "Database administrator", persian: "مدیر پایگاه داده", category: "فناوری اطلاعات" },
+            { english: "Programmer", persian: "برنامه نویس", category: "فناوری اطلاعات" },
+            { english: "Software developer", persian: "توسعه دهنده نرم افزار", category: "فناوری اطلاعات" },
+            { english: "Web designer", persian: "طراح وب", category: "فناوری اطلاعات" },
+            { english: "Web developer", persian: "توسعه دهنده وب", category: "فناوری اطلاعات" },
+            { english: "Computer Programmer", persian: "برنامه نویس کامپیوتر", category: "فناوری اطلاعات" },
+            { english: "Computer and Information Research Scientists", persian: "دانشمندان علوم کامپیوتر و اطلاعات", category: "فناوری اطلاعات" },
+            { english: "Network and Computer System Administrators", persian: "مدیران شبکه و سیستم‌های کامپیوتری", category: "فناوری اطلاعات" },
+            { english: "Computer System Analyst", persian: "تحلیلگر پشتیبانی کامپیوتر", category: "فناوری اطلاعات" },
+            { english: "Computer Network Architect", persian: "معمار شبکه کامپیوتری", category: "فناوری اطلاعات" },
+            { english: "Computer technician", persian: "متخصص فنی کامپیوتر", category: "فناوری اطلاعات" },
+            { english: "Graphic designer", persian: "طراح گرافیک", category: "فناوری اطلاعات" },
+            { english: "Computer operator", persian: "متصدی کامپیوتر", category: "فناوری اطلاعات" },
+            { english: "Information systems security manager", persian: "مدیر امنیت و اطلاعات", category: "فناوری اطلاعات" },
+            
+            // فروش و خدمات
+            { english: "Antique dealer", persian: "دلال عتیقه جات", category: "فروش و خدمات" },
+            { english: "Art dealer", persian: "دلال هنر", category: "فروش و خدمات" },
+            { english: "Estate agent", persian: "مشاور املاک", category: "فروش و خدمات" },
+            { english: "Bookbinder", persian: "صحاف", category: "فروش و خدمات" },
+            { english: "Barber / Hair stylist", persian: "آرایشگر", category: "فروش و خدمات" },
+            { english: "Beautician", persian: "متخصص زیبایی", category: "فروش و خدمات" },
+            { english: "Bookkeeper", persian: "دفتردار", category: "فروش و خدمات" },
+            { english: "Caretaker", persian: "سرایدار", category: "فروش و خدمات" },
+            { english: "Cashier", persian: "صندوق دار", category: "فروش و خدمات" },
+            { english: "Hairdresser", persian: "آرایشگر زنانه", category: "فروش و خدمات" },
+            { english: "Tattooist", persian: "خالکوب", category: "فروش و خدمات" },
+            { english: "Sales assistant/ shop assistant", persian: "دستیار فروش / شاگرد مغازه", category: "فروش و خدمات" },
+            { english: "Shopkeeper", persian: "مغازه دار", category: "فروش و خدمات" },
+            { english: "Store detective", persian: "نگهبان فروشگاه", category: "فروش و خدمات" },
+            { english: "Travel agent", persian: "کارمند آژانس مسافرتی", category: "فروش و خدمات" },
+            { english: "Dressmaker", persian: "خیاط زنانه", category: "فروش و خدمات" },
+            { english: "Butcher", persian: "قصاب", category: "فروش و خدمات" },
+            { english: "Baker", persian: "نانوا، شیرینی پز", category: "فروش و خدمات" },
+            { english: "Fishmonger", persian: "ماهی فروش", category: "فروش و خدمات" },
+            { english: "Florist", persian: "گل فروش", category: "فروش و خدمات" },
+            { english: "Greengrocer", persian: "سبزی فروش", category: "فروش و خدمات" },
+            { english: "Tailor", persian: "خیاط", category: "فروش و خدمات" },
+            { english: "Driving instructor", persian: "معلم رانندگی", category: "فروش و خدمات" },
+            { english: "Cleaner", persian: "نظافت چی", category: "فروش و خدمات" },
+            { english: "Gardener", persian: "باغبان", category: "فروش و خدمات" },
+            { english: "Maid", persian: "خدمتکار خانم", category: "فروش و خدمات" },
+            { english: "Chimney sweep", persian: "دودکش پاک کن", category: "فروش و خدمات" },
+            { english: "Clothier", persian: "لباس فروش", category: "فروش و خدمات" },
+            { english: "Ironmonger", persian: "ابزارفروش", category: "فروش و خدمات" },
+            { english: "Confectioner", persian: "قناد", category: "فروش و خدمات" },
+            { english: "Delivery person", persian: "پیک", category: "فروش و خدمات" },
+            { english: "Jeweler", persian: "جواهرفروش", category: "فروش و خدمات" },
+            { english: "Retailer", persian: "خرده فروش", category: "فروش و خدمات" },
+            { english: "Wholesaler", persian: "عمده فروش", category: "فروش و خدمات" },
+            { english: "Business owner", persian: "صاحب کار", category: "فروش و خدمات" },
+            { english: "Store manager", persian: "مدیر فروشگاه", category: "فروش و خدمات" },
+            
+            // بهداشت و خدمات اجتماعی
+            { english: "Counsellor", persian: "مشاور", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Dentist", persian: "دندان پزشک", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Dental hygienist", persian: "کمک دندان پزشک (بهدار دندان)", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Doctor", persian: "دکتر", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Surgeon", persian: "جراح", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Nurse", persian: "پرستار", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Midwife", persian: "قابله، ماما", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Nanny / Babysitter", persian: "پرستار بچه", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Optician / optometrist", persian: "بینایی سنج / عینک ساز", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Paramedic", persian: "پیراپزشک", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Pharmacist / Chemist", persian: "داروساز", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Physiotherapist", persian: "فیزیوتراپیست", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Psychiatrist", persian: "روانپزشک", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Psychologist", persian: "روانشناس", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Therapist", persian: "درمانگر", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Vet / veterinarian", persian: "دامپزشک", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Social worker", persian: "مددکار اجتماعی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Cardiologist", persian: "متخصص قلب", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Anesthesiologist", persian: "دکتر بی هوشی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Dermatologist", persian: "دکتر پوست", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Endocrinologist", persian: "متخصص غدد", category: "بهداشت و خدمات اجتماعی" },
+            { english: "General practitioner", persian: "پزشک عمومی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Family doctor", persian: "پزشک خانواده", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Gynecologist", persian: "پزشک زنان", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Hematologist", persian: "متخصص خون", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Infectious disease specialist", persian: "متخصص بیماری های عفونی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Internist", persian: "متخصص داخلی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Neurologist", persian: "متخصص اعصاب", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Obstetrician", persian: "پزشک زایمان", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Oncologist", persian: "متخصص سرطان", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Ophthalmologist", persian: "چشم پزشک", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Orthodontist", persian: "متخصص ارتودنسی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Orthopedist", persian: "ارتوپد", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Otolaryngologist", persian: "دکتر گوش، حلق و بینی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Pediatrician", persian: "پزشک اطفال", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Plastic Surgeon", persian: "جراح پلاستیک", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Psychoanalyst", persian: "روانکاو", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Radiologist", persian: "پرتو شناس، رادیولوژیست", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Urologist", persian: "متخصص کلیه و مجاری ادرار", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Intern / houseman", persian: "انترن", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Medical secretary", persian: "منشی دکتر", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Physician assistant", persian: "بهیار", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Carer", persian: "پرستار سالمند و بیمار", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Lab technician", persian: "تکنسین آزمایشگاه", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Medical record technician", persian: "کارشناس گزارشات پزشکی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Health and safety officer", persian: "مامور بهداشت و ایمنی", category: "بهداشت و خدمات اجتماعی" },
+            { english: "Biomedical engineering", persian: "مهندسی پزشکی", category: "بهداشت و خدمات اجتماعی" },
+            
+            // کارهای فنی
+            { english: "Blacksmith", persian: "آهنگر", category: "کارهای فنی" },
+            { english: "Bricklayer", persian: "آجرچین", category: "کارهای فنی" },
+            { english: "Builder", persian: "سازنده / بنا", category: "کارهای فنی" },
+            { english: "Carpenter", persian: "نجار", category: "کارهای فنی" },
+            { english: "Bookseller", persian: "کتاب فروش", category: "کارهای فنی" },
+            { english: "Decorator", persian: "تزئینگر، دکوراتور", category: "کارهای فنی" },
+            { english: "Electrician", persian: "برقکار", category: "کارهای فنی" },
+            { english: "Glazier", persian: "شیشه بر", category: "کارهای فنی" },
+            { english: "Masseur / Masseuse", persian: "ماساژور مرد / ماساژور زن", category: "کارهای فنی" },
+            { english: "Mechanic", persian: "مکانیک", category: "کارهای فنی" },
+            { english: "Plasterer", persian: "گچ کار", category: "کارهای فنی" },
+            { english: "Plumber", persian: "لوله کش", category: "کارهای فنی" },
+            { english: "Stonemason", persian: "سنگ کار / سنگ تراش", category: "کارهای فنی" },
+            { english: "Welder", persian: "جوشکار", category: "کارهای فنی" },
+            { english: "Watchmaker", persian: "ساعت ساز", category: "کارهای فنی" },
+            { english: "Repairman", persian: "تعمیرکار", category: "کارهای فنی" },
+            { english: "Cutter", persian: "برشکار", category: "کارهای فنی" },
+            { english: "Body shop", persian: "صافکاری ماشین", category: "کارهای فنی" },
+            { english: "Auto mechanic", persian: "مکانیک ماشین", category: "کارهای فنی" },
+            
+            // گردشگری
+            { english: "Barman / Barmaid", persian: "فروشنده نوشیدنی", category: "گردشگری" },
+            { english: "Bartender", persian: "متصدی بار", category: "گردشگری" },
+            { english: "Bouncer", persian: "نگهبان بار یا کلوب", category: "گردشگری" },
+            { english: "Cook", persian: "آشپز", category: "گردشگری" },
+            { english: "Chef", persian: "سر آشپز", category: "گردشگری" },
+            { english: "Hotel manager", persian: "مدیر هتل", category: "گردشگری" },
+            { english: "Porter / Doorman", persian: "دربان", category: "گردشگری" },
+            { english: "Waiter / Waitress", persian: "پیشخدمت (مرد / زن)", category: "گردشگری" },
+            { english: "Tour leader", persian: "راهنمای تور", category: "گردشگری" },
+            { english: "Housekeeper", persian: "خانه دار هتل", category: "گردشگری" },
+            { english: "Receptionist", persian: "پذیرش", category: "گردشگری" },
+            { english: "Chambermaid", persian: "خدمتکار هتل", category: "گردشگری" },
+            { english: "Bellboy / bellhop", persian: "چمدان بر هتل", category: "گردشگری" },
+            { english: "Commissionaire / concierge", persian: "دربان هتل", category: "گردشگری" },
+            { english: "Hotelier", persian: "هتلدار", category: "گردشگری" },
+            { english: "Valet", persian: "متصدی پارک خودرو", category: "گردشگری" },
+            { english: "Travel agent", persian: "کارمند آژانس مسافرتی", category: "گردشگری" },
+            
+            // حمل و نقل
+            { english: "Air traffic controller", persian: "کنترل کننده ترافیک هوایی", category: "حمل و نقل" },
+            { english: "Bus driver", persian: "راننده اتوبوس", category: "حمل و نقل" },
+            { english: "Pilot", persian: "خلبان", category: "حمل و نقل" },
+            { english: "Copilot", persian: "کمک خلبان", category: "حمل و نقل" },
+            { english: "Flight attendant", persian: "مهماندار", category: "حمل و نقل" },
+            { english: "Sea captain", persian: "کاپیتان کشتی", category: "حمل و نقل" },
+            { english: "Taxi driver", persian: "راننده تاکسی", category: "حمل و نقل" },
+            { english: "Porter", persian: "باربر", category: "حمل و نقل" },
+            { english: "Astronaut", persian: "فضانورد", category: "حمل و نقل" },
+            { english: "Lorry driver / Truck driver", persian: "راننده کامیون", category: "حمل و نقل" },
+            { english: "Chauffeur", persian: "راننده شخصی", category: "حمل و نقل" },
+            { english: "Train driver", persian: "راننده قطار", category: "حمل و نقل" },
+            { english: "Motorcycle courier", persian: "پیک موتوری", category: "حمل و نقل" },
+            
+            // هنر و ادبیات
+            { english: "Artist", persian: "هنرمند", category: "هنر و ادبیات" },
+            { english: "Editor", persian: "ویراستار", category: "هنر و ادبیات" },
+            { english: "Fashion designer", persian: "طراح مد", category: "هنر و ادبیات" },
+            { english: "Graphic designer", persian: "طراح گرافیک", category: "هنر و ادبیات" },
+            { english: "Illustrator", persian: "تصویرگر", category: "هنر و ادبیات" },
+            { english: "Journalist", persian: "روزنامه نگار", category: "هنر و ادبیات" },
+            { english: "Painter", persian: "نقاش", category: "هنر و ادبیات" },
+            { english: "Photographer", persian: "عکاس", category: "هنر و ادبیات" },
+            { english: "Playwright / Dramatist", persian: "نمایش نامه نویس", category: "هنر و ادبیات" },
+            { english: "Poet", persian: "شاعر", category: "هنر و ادبیات" },
+            { english: "Conductor", persian: "رهبر ارکستر", category: "هنر و ادبیات" },
+            { english: "Sculptor", persian: "مجسمه ساز", category: "هنر و ادبیات" },
+            { english: "Writer", persian: "نویسنده", category: "هنر و ادبیات" },
+            { english: "Publisher", persian: "ناشر", category: "هنر و ادبیات" },
+            
+            // رسانه و سرگرمی
+            { english: "Actor / Actress", persian: "بازیگر (مرد / زن)", category: "رسانه و سرگرمی" },
+            { english: "Comedian", persian: "کمدین", category: "رسانه و سرگرمی" },
+            { english: "Composer", persian: "آهنگ ساز", category: "رسانه و سرگرمی" },
+            { english: "Dancer", persian: "رقاص", category: "رسانه و سرگرمی" },
+            { english: "Director", persian: "کارگردان", category: "رسانه و سرگرمی" },
+            { english: "Musician", persian: "نوازنده", category: "رسانه و سرگرمی" },
+            { english: "DJ (disc jockey)", persian: "دی جی", category: "رسانه و سرگرمی" },
+            { english: "Singer", persian: "خواننده", category: "رسانه و سرگرمی" },
+            { english: "Newsreader / Newscaster", persian: "اخبارگو", category: "رسانه و سرگرمی" },
+            { english: "Producer", persian: "تهیه کننده", category: "رسانه و سرگرمی" },
+            { english: "Presenter / Host", persian: "مجری", category: "رسانه و سرگرمی" },
+            { english: "Reporter", persian: "خبرنگار / گزارشگر", category: "رسانه و سرگرمی" },
+            { english: "Weatherman", persian: "هواشناس", category: "رسانه و سرگرمی" },
+            { english: "Announcer", persian: "گوینده", category: "رسانه و سرگرمی" },
+            { english: "Advertising executive", persian: "مجری تبلیغاتی", category: "رسانه و سرگرمی" },
+            { english: "Public relations manager", persian: "مدیر روابط عمومی", category: "رسانه و سرگرمی" },
+            
+            // قانون و نظام اداری
+            { english: "President", persian: "رییس جمهور", category: "قانون و نظام اداری" },
+            { english: "Prime minister", persian: "نخست وزیر", category: "قانون و نظام اداری" },
+            { english: "Minister", persian: "وزیر", category: "قانون و نظام اداری" },
+            { english: "Attorney", persian: "وکیل مدافع", category: "قانون و نظام اداری" },
+            { english: "Bodyguard", persian: "محافظ شخصی", category: "قانون و نظام اداری" },
+            { english: "Detective", persian: "کاراگاه", category: "قانون و نظام اداری" },
+            { english: "Judge", persian: "قاضی", category: "قانون و نظام اداری" },
+            { english: "Lawyer", persian: "وکیل", category: "قانون و نظام اداری" },
+            { english: "Magistrate", persian: "دادرس", category: "قانون و نظام اداری" },
+            { english: "Police officer", persian: "افسر پلیس", category: "قانون و نظام اداری" },
+            { english: "Private detective", persian: "کاراگاه خصوصی", category: "قانون و نظام اداری" },
+            { english: "Sergeant", persian: "گروهبان", category: "قانون و نظام اداری" },
+            { english: "Traffic warden", persian: "مامور راهنمایی و رانندگی", category: "قانون و نظام اداری" },
+            { english: "Soldier", persian: "سرباز", category: "قانون و نظام اداری" },
+            { english: "Mayor", persian: "شهردار", category: "قانون و نظام اداری" },
+            { english: "Colonel", persian: "سرهنگ", category: "قانون و نظام اداری" },
+            { english: "Army", persian: "نظامی", category: "قانون و نظام اداری" },
+            { english: "Congressman", persian: "سخنگو", category: "قانون و نظام اداری" },
+            { english: "Governor", persian: "فرماندار", category: "قانون و نظام اداری" },
+            { english: "Senator", persian: "سناتور", category: "قانون و نظام اداری" },
+            { english: "Head of Office", persian: "رییس دفتر", category: "قانون و نظام اداری" },
+            { english: "Officer", persian: "افسر", category: "قانون و نظام اداری" },
+            { english: "Inspector", persian: "بازرس", category: "قانون و نظام اداری" },
+            { english: "Store detective", persian: "بازرس فروشگاه", category: "قانون و نظام اداری" },
+            { english: "Security officer", persian: "حراست", category: "قانون و نظام اداری" },
+            { english: "Auditor", persian: "حسابرس", category: "قانون و نظام اداری" },
+            { english: "Bookkeeper", persian: "دفتردار", category: "قانون و نظام اداری" },
+            { english: "Brigadier", persian: "سرتیپ", category: "قانون و نظام اداری" },
+            { english: "Staff manager", persian: "رییس کارگزینی", category: "قانون و نظام اداری" },
+            { english: "Prison officer / warden", persian: "زندانبان", category: "قانون و نظام اداری" },
+            { english: "Council", persian: "شورا", category: "قانون و نظام اداری" },
+            { english: "Counsellor", persian: "عضو شورای شهر", category: "قانون و نظام اداری" },
+            { english: "Traffic officer", persian: "مامور پلیس راهور", category: "قانون و نظام اداری" },
+            { english: "Customs officer", persian: "مامور گمرک", category: "قانون و نظام اداری" },
+            { english: "Executive manager", persian: "مدیر اجرایی", category: "قانون و نظام اداری" },
+            { english: "Credit manager", persian: "مدیر اعتبارات", category: "قانون و نظام اداری" },
+            { english: "Vice president", persian: "معاون رییس جمهور", category: "قانون و نظام اداری" },
+            { english: "Ministry of foreign affairs", persian: "وزیر امور خارجه", category: "قانون و نظام اداری" },
+            { english: "Solicitor", persian: "وکیل، رایزن", category: "قانون و نظام اداری" },
+            { english: "Barrister", persian: "وکیل مدافع", category: "قانون و نظام اداری" },
+            { english: "Prosecutor", persian: "دادیار", category: "قانون و نظام اداری" },
+            
+            // ورزش و اوقات فراغت
+            { english: "Dance teacher / Dance instructor", persian: "مربی رقص", category: "ورزش و اوقات فراغت" },
+            { english: "Fitness instructor", persian: "مربی بدنسازی", category: "ورزش و اوقات فراغت" },
+            { english: "Martial arts instructor", persian: "مربی ورزش های رزمی", category: "ورزش و اوقات فراغت" },
+            { english: "Personal trainer", persian: "مربی شخصی", category: "ورزش و اوقات فراغت" },
+            { english: "Professional footballer", persian: "فوتبالیست حرفه ای", category: "ورزش و اوقات فراغت" },
+            { english: "Footballer", persian: "فوتبالیست", category: "ورزش و اوقات فراغت" },
+            { english: "Sportsman / Sportswoman", persian: "ورزشکار مرد / ورزشکار زن", category: "ورزش و اوقات فراغت" },
+            { english: "Coach", persian: "مربی", category: "ورزش و اوقات فراغت" },
+            { english: "Dancer", persian: "رقاص", category: "ورزش و اوقات فراغت" },
+            { english: "Referee", persian: "داور", category: "ورزش و اوقات فراغت" },
+            { english: "Groundsman / groundskeeper", persian: "نگهبان زمین ورزشی", category: "ورزش و اوقات فراغت" },
+            
+            // تدریس و محیط آموزشی
+            { english: "Teacher", persian: "معلم", category: "تدریس و محیط آموزشی" },
+            { english: "Teaching assistant", persian: "دستیار آموزشی", category: "تدریس و محیط آموزشی" },
+            { english: "Lecturer", persian: "مدرس / سخنران", category: "تدریس و محیط آموزشی" },
+            { english: "Music teacher", persian: "مدرس موسیقی", category: "تدریس و محیط آموزشی" },
+            { english: "Headmistress", persian: "مدیر خانم", category: "تدریس و محیط آموزشی" },
+            { english: "Headmaster", persian: "مدیر آقا", category: "تدریس و محیط آموزشی" },
+            { english: "Principal", persian: "مدیر مدرسه", category: "تدریس و محیط آموزشی" },
+            { english: "Archivist", persian: "مسئول بایگانی", category: "تدریس و محیط آموزشی" },
+            { english: "Dean", persian: "رییس دانشکده", category: "تدریس و محیط آموزشی" },
+            { english: "Physicist", persian: "فیزیکدان", category: "تدریس و محیط آموزشی" },
+            { english: "Librarian", persian: "کتابدار", category: "تدریس و محیط آموزشی" },
+            { english: "Schoolmaster", persian: "مدیر مدرسه", category: "تدریس و محیط آموزشی" },
+            { english: "Tutor", persian: "معلم خصوصی", category: "تدریس و محیط آموزشی" },
+            { english: "Professor", persian: "استاد", category: "تدریس و محیط آموزشی" },
+            
+            // حوزه دانش
+            { english: "Biologist", persian: "زیست شناس", category: "حوزه دانش" },
+            { english: "Botanist", persian: "گیاه شناس", category: "حوزه دانش" },
+            { english: "Chemist", persian: "شیمیدان", category: "حوزه دانش" },
+            { english: "Physicist", persian: "فیزیک دان", category: "حوزه دانش" },
+            { english: "Researcher", persian: "محقق", category: "حوزه دانش" },
+            { english: "Scientist", persian: "دانشمند", category: "حوزه دانش" },
+            { english: "Zoologist", persian: "جانورشناس", category: "حوزه دانش" },
+            { english: "Sociologist", persian: "جامعه شناس", category: "حوزه دانش" },
+            { english: "Inventor", persian: "مخترع", category: "حوزه دانش" },
+            
+            // کار خلاف
+            { english: "Burglar", persian: "دزد، سارق", category: "کار خلاف" },
+            { english: "Drug dealer / Dealer", persian: "مواد فروش", category: "کار خلاف" },
+            { english: "Forger", persian: "جاعل", category: "کار خلاف" },
+            { english: "Mercenary", persian: "مزدور", category: "کار خلاف" },
+            { english: "Pickpocket", persian: "جیب بر", category: "کار خلاف" },
+            { english: "Smuggler", persian: "قاچاقچی", category: "کار خلاف" },
+            { english: "Thief", persian: "دزد", category: "کار خلاف" },
+            { english: "Poacher", persian: "شکارچی غیر قانونی", category: "کار خلاف" },
+            
+            // باقی مشاغل
+            { english: "Archaeologist", persian: "باستان شناس", category: "باقی مشاغل" },
+            { english: "Architect", persian: "معمار", category: "باقی مشاغل" },
+            { english: "Civil servant", persian: "کارمند دولت", category: "باقی مشاغل" },
+            { english: "Construction worker", persian: "کارگر ساخت و ساز", category: "باقی مشاغل" },
+            { english: "Diplomat", persian: "دیپلمات", category: "باقی مشاغل" },
+            { english: "Engineer", persian: "مهندس", category: "باقی مشاغل" },
+            { english: "Farmer", persian: "کشاورز", category: "باقی مشاغل" },
+            { english: "Firefighter", persian: "آتش نشان", category: "باقی مشاغل" },
+            { english: "Fisherman", persian: "ماهیگیر", category: "باقی مشاغل" },
+            { english: "Housewife", persian: "زن خانه دار", category: "باقی مشاغل" },
+            { english: "Interior designer", persian: "طراح داخلی", category: "باقی مشاغل" },
+            { english: "Interpreter", persian: "مترجم شفاهی", category: "باقی مشاغل" },
+            { english: "Librarian", persian: "کتابدار", category: "باقی مشاغل" },
+            { english: "Miner", persian: "معدن چی", category: "باقی مشاغل" },
+            { english: "Model", persian: "مدل", category: "باقی مشاغل" },
+            { english: "Politician", persian: "سیاست مدار", category: "باقی مشاغل" },
+            { english: "Postman", persian: "پستچی", category: "باقی مشاغل" },
+            { english: "Property development", persian: "بسازبفروش", category: "باقی مشاغل" },
+            { english: "Temp (temporary worker)", persian: "کارگر موقت", category: "باقی مشاغل" },
+            { english: "Translator", persian: "مترجم (مکتوب)", category: "باقی مشاغل" },
+            { english: "Sailor / Seafarer", persian: "ملوان", category: "باقی مشاغل" },
+            { english: "Leader", persian: "رهبر", category: "باقی مشاغل" },
+            { english: "Forester", persian: "جنگلبان", category: "باقی مشاغل" },
+            { english: "Clergyman", persian: "روحانی", category: "باقی مشاغل" },
+            { english: "Muezzin", persian: "موذن", category: "باقی مشاغل" },
+            { english: "Grocer", persian: "بقال", category: "باقی مشاغل" },
+            { english: "Rancher", persian: "دامدار", category: "باقی مشاغل" },
+            { english: "Captain", persian: "ناخدا / کاپیتان", category: "باقی مشاغل" },
+            { english: "Specialist / expert", persian: "متخصص", category: "باقی مشاغل" },
+            { english: "Diver", persian: "غواص", category: "باقی مشاغل" },
+            { english: "Operator", persian: "تلفن چی", category: "باقی مشاغل" },
+            { english: "Priest", persian: "کشیش", category: "باقی مشاغل" },
+            { english: "Shepherd", persian: "چوپان", category: "باقی مشاغل" },
+            { english: "Merchant", persian: "بازرگان", category: "باقی مشاغل" },
+            { english: "Typist", persian: "ماشین نویس", category: "باقی مشاغل" },
+            { english: "Webmaster", persian: "مدیر شبکه / متخصص سایت", category: "باقی مشاغل" },
+            { english: "Tractor driver", persian: "راننده تراکتور", category: "باقی مشاغل" },
+            { english: "Distributor", persian: "توزیع کننده", category: "باقی مشاغل" },
+            { english: "Sponsor", persian: "حامی مالی", category: "باقی مشاغل" },
+            { english: "Refuse collector / Bin man", persian: "رفتگر", category: "باقی مشاغل" },
+            { english: "Window cleaner", persian: "شیشه پاک کن", category: "باقی مشاغل" },
+            { english: "Mover", persian: "کارگر اسباب کشی", category: "باقی مشاغل" },
+            { english: "Dockworker", persian: "کارگر بارانداز", category: "باقی مشاغل" },
+            { english: "Factory worker", persian: "کارگر کارخانه", category: "باقی مشاغل" },
+            { english: "Charity worker", persian: "کارمند خیریه", category: "باقی مشاغل" },
+            { english: "Advertising agent", persian: "مامور تبلیغ", category: "باقی مشاغل" },
+            { english: "Pest controller", persian: "مامور مهار آفات", category: "باقی مشاغل" },
+            { english: "Tree surgeon", persian: "مامور هرس درختان", category: "باقی مشاغل" },
+            { english: "Logistics manager", persian: "مدیر تدارکات", category: "باقی مشاغل" },
+            { english: "Registrar", persian: "مدیر دفتر ثبت", category: "باقی مشاغل" },
+            { english: "Construction manager", persian: "مدیر ساخت و ساز", category: "باقی مشاغل" },
+            { english: "Technical director", persian: "مدیر فنی", category: "باقی مشاغل" },
+            { english: "General director", persian: "مدیر کل", category: "باقی مشاغل" },
+            { english: "Category manager", persian: "مدیر گروه", category: "باقی مشاغل" },
+            { english: "Stock clerk", persian: "مسئول انبار", category: "باقی مشاغل" },
+            { english: "Consultant", persian: "مشاور، رایزن", category: "باقی مشاغل" },
+            { english: "Recruitment consultant", persian: "مشاور استخدام", category: "باقی مشاغل" },
+            { english: "Legal advisor", persian: "مشاور قانونی", category: "باقی مشاغل" },
+            { english: "Management consultant", persian: "مشاور مدیریتی", category: "باقی مشاغل" },
+            { english: "Author", persian: "مولف", category: "باقی مشاغل" },
+            { english: "Assembler", persian: "مونتاژکار", category: "باقی مشاغل" },
+            { english: "Surveyor", persian: "نقشه بردار", category: "باقی مشاغل" },
+            { english: "Polymer engineer", persian: "مهندس پلیمر", category: "باقی مشاغل" },
+            { english: "Stockbreeder", persian: "دامدار", category: "باقی مشاغل" },
+            { english: "Environmental engineer", persian: "مهندس محیط زیست", category: "باقی مشاغل" },
+        ];
+
+        // مثال‌های انگلیسی و ترجمه فارسی برای هر شغل
+        const jobExamples = {
+            "Accountant": {
+                en: "An accountant manages financial records and prepares tax documents.",
+                fa: "یک حسابدار سوابق مالی را مدیریت می‌کند و اسناد مالیاتی را آماده می‌نماید."
+            },
+            "Doctor": {
+                en: "A doctor diagnoses and treats illnesses and injuries.",
+                fa: "یک دکتر بیماری‌ها و آسیب‌ها را تشخیص داده و درمان می‌کند."
+            },
+            "Teacher": {
+                en: "A teacher educates students in various subjects at school.",
+                fa: "یک معلم دانش‌آموزان را در موضوعات مختلف در مدرسه آموزش می‌دهد."
+            },
+            "Engineer": {
+                en: "An engineer designs and builds machines, structures, or systems.",
+                fa: "یک مهندس ماشین‌آلات، سازه‌ها یا سیستم‌ها را طراحی و می‌سازد."
+            },
+            "Programmer": {
+                en: "A programmer writes code to create software applications.",
+                fa: "یک برنامه نویس کد می‌نویسد تا برنامه‌های نرم‌افزاری ایجاد کند."
+            },
+            "Chef": {
+                en: "A chef prepares and cooks food in a restaurant or hotel.",
+                fa: "یک سرآشپز در رستوران یا هتل غذا آماده کرده و می‌پزد."
+            },
+            "Pilot": {
+                en: "A pilot flies airplanes and ensures passenger safety.",
+                fa: "یک خلبان هواپیماها را هدایت می‌کند و ایمنی مسافران را تضمین می‌نماید."
+            },
+            "Architect": {
+                en: "An architect designs buildings and supervises their construction.",
+                fa: "یک معمار ساختمان‌ها را طراحی می‌کند و ساخت آنها را نظارت می‌نماید."
+            },
+            "Lawyer": {
+                en: "A lawyer provides legal advice and represents clients in court.",
+                fa: "یک وکیل مشاوره حقوقی ارائه می‌دهد و از موکلین در دادگاه دفاع می‌کند."
+            },
+            "Artist": {
+                en: "An artist creates paintings, sculptures, or other visual artworks.",
+                fa: "یک هنرمند نقاشی‌ها، مجسمه‌ها یا سایر آثار هنری بصری خلق می‌کند."
+            },
+            "Nurse": {
+                en: "A nurse cares for patients and assists doctors in medical treatment.",
+                fa: "یک پرستار از بیماران مراقبت می‌کند و به دکترها در درمان پزشکی کمک می‌نماید."
+            },
+            "Police officer": {
+                en: "A police officer enforces laws and protects public safety.",
+                fa: "یک افسر پلیس قوانین را اجرا می‌کند و ایمنی عمومی را حفظ می‌نماید."
+            },
+            "Farmer": {
+                en: "A farmer cultivates crops and raises animals for food production.",
+                fa: "یک کشاورز محصولات کشاورزی پرورش می‌دهد و حیوانات را برای تولید غذا پرورش می‌دهد."
+            },
+            "Scientist": {
+                en: "A scientist conducts research to discover new knowledge.",
+                fa: "یک دانشمند تحقیق انجام می‌دهد تا دانش جدیدی کشف کند."
+            },
+            "Journalist": {
+                en: "A journalist reports news and current events to the public.",
+                fa: "یک روزنامه نگار اخبار و رویدادهای جاری را به عموم مردم گزارش می‌دهد."
+            }
+        };
+
+        // Function to generate phonetic pronunciation
+        function generatePronunciation(englishTerm) {
+            const term = englishTerm.toLowerCase();
+            let pronunciation = "";
+            
+            // Simple pronunciation rules
+            const rules = [
+                { pattern: /tion$/, replacement: "شن" },
+                { pattern: /er$/, replacement: "ر" },
+                { pattern: /or$/, replacement: "ر" },
+                { pattern: /ist$/, replacement: "یست" },
+                { pattern: /ian$/, replacement: "ین" },
+                { pattern: /ant$/, replacement: "نت" },
+                { pattern: /ent$/, replacement: "نت" },
+                { pattern: /man$/, replacement: "من" },
+                { pattern: /woman$/, replacement: "وومن" }
+            ];
+            
+            let processed = term;
+            for (const rule of rules) {
+                if (rule.pattern.test(processed)) {
+                    processed = processed.replace(rule.pattern, rule.replacement);
+                    break;
+                }
+            }
+            
+            // Capitalize first letter
+            pronunciation = processed.charAt(0).toUpperCase() + processed.slice(1);
+            return pronunciation;
+        }
+
+        // Function to get example sentence for a job
+        function getJobExample(englishTerm) {
+            // Check if we have a specific example
+            if (jobExamples[englishTerm]) {
+                return jobExamples[englishTerm];
+            }
+            
+            // Otherwise, generate a generic example
+            const genericExamples = [
+                {
+                    en: `A ${englishTerm} performs important duties in their field of work.`,
+                    fa: `یک ${englishTerm} وظایف مهمی در زمینه کاری خود انجام می‌دهد.`
+                },
+                {
+                    en: `The ${englishTerm} works professionally to provide services to people.`,
+                    fa: `${englishTerm} به صورت حرفه‌ای کار می‌کند تا خدمات را به مردم ارائه دهد.`
+                },
+                {
+                    en: `Many people choose to become a ${englishTerm} as their career.`,
+                    fa: `بسیاری از مردم انتخاب می‌کنند که ${englishTerm} شوند به عنوان شغل خود.`
+                }
+            ];
+            
+            return genericExamples[Math.floor(Math.random() * genericExamples.length)];
+        }
+
+        // Function to render job cards
+        function renderJobs(jobs) {
+            const container = document.getElementById('jobsContainer');
+            const jobCount = document.getElementById('jobCount');
+            
+            if (jobs.length === 0) {
+                container.innerHTML = `
+                    <div class="no-results">
+                        <i class="fas fa-search" style="font-size: 3rem; margin-bottom: 20px; color: var(--accent);"></i>
+                        <h3 style="margin-bottom: 12px; font-size: 1.4rem;">هیچ شغلی یافت نشد</h3>
+                        <p style="color: #666; font-size: 1rem;">لطفاً با واژه‌های دیگری جستجو کنید</p>
+                    </div>
+                `;
+                jobCount.textContent = `۰ شغل یافت شد`;
+                return;
+            }
+            
+            container.innerHTML = '';
+            jobCount.textContent = `${jobs.length} شغل یافت شد`;
+            
+            jobs.forEach((job, index) => {
+                const pronunciation = generatePronunciation(job.english);
+                const card = document.createElement('div');
+                card.className = 'job-card';
+                card.style.animationDelay = `${(index % 20) * 0.05}s`;
+                
+                card.innerHTML = `
+                    <div class="english-term">${job.english}</div>
+                    <div class="persian-term">${job.persian}</div>
+                    <button class="more-details-btn" data-term="${job.english}">
+                        <i class="fas fa-info-circle"></i> توضیحات بیشتر
+                    </button>
+                    <button class="play-sound" data-term="${job.english}">
+                        <i class="fas fa-play"></i>
+                    </button>
+                `;
+                
+                // Add click event to open modal
+                card.addEventListener('click', () => openJobModal(job));
+                
+                // Add click event to more details button
+                const moreDetailsBtn = card.querySelector('.more-details-btn');
+                moreDetailsBtn.addEventListener('click', function(e) {
+                    e.stopPropagation(); // Prevent triggering card click
+                    openJobModal(job);
+                });
+                
+                container.appendChild(card);
+            });
+            
+            // Add event listeners to play sound buttons
+            document.querySelectorAll('.play-sound').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.stopPropagation(); // Prevent triggering card click
+                    const term = this.getAttribute('data-term');
+                    speakTerm(term);
+                    this.innerHTML = '<i class="fas fa-volume-up"></i>';
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-play"></i>';
+                    }, 1000);
+                });
+            });
+        }
+
+        // Function to speak the English term
+        function speakTerm(term) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(term);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('قابلیت پخش صدا در مرورگر شما پشتیبانی نمی‌شود');
+            }
+        }
+
+        // Function to open modal with job details
+        function openJobModal(job) {
+            const modalOverlay = document.getElementById('modalOverlay');
+            const modalEnglish = document.getElementById('modalEnglish');
+            const modalPersian = document.getElementById('modalPersian');
+            const modalPronunciation = document.getElementById('modalPronunciation');
+            const modalSentenceEn = document.getElementById('modalSentenceEn');
+            const modalSentenceFa = document.getElementById('modalSentenceFa');
+            const modalPlaySound = document.getElementById('modalPlaySound');
+            
+            const pronunciation = generatePronunciation(job.english);
+            const example = getJobExample(job.english);
+            
+            modalEnglish.textContent = job.english;
+            modalPersian.textContent = job.persian;
+            modalPronunciation.textContent = `تلفظ: ${pronunciation}`;
+            modalSentenceEn.textContent = example.en;
+            modalSentenceFa.textContent = example.fa;
+            
+            // Update play sound button
+            modalPlaySound.setAttribute('data-term', job.english);
+            modalPlaySound.innerHTML = '<i class="fas fa-play"></i>';
+            
+            // Show modal
+            modalOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            // Play sound when modal play button is clicked
+            modalPlaySound.addEventListener('click', function() {
+                speakTerm(job.english);
+                this.innerHTML = '<i class="fas fa-volume-up"></i>';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-play"></i>';
+                }, 1000);
+            });
+        }
+
+        // Function to close modal
+        function closeModal() {
+            const modalOverlay = document.getElementById('modalOverlay');
+            modalOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Function to filter jobs based on search input
+        function filterJobs() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            
+            if (!searchTerm) {
+                renderJobs(jobsData);
+                return;
+            }
+            
+            const filteredJobs = jobsData.filter(job => {
+                return job.english.toLowerCase().includes(searchTerm) || 
+                       job.persian.includes(searchTerm);
+            });
+            
+            renderJobs(filteredJobs);
+        }
+
+        // Initial render
+        document.addEventListener('DOMContentLoaded', () => {
+            renderJobs(jobsData);
+            
+            // Add event listener to search input
+            document.getElementById('searchInput').addEventListener('input', filterJobs);
+            
+            // Close modal when clicking close button
+            document.getElementById('closeModal').addEventListener('click', closeModal);
+            
+            // Close modal when clicking outside content
+            document.getElementById('modalOverlay').addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeModal();
+                }
+            });
+            
+            // Close modal with Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeModal();
+                }
+            });
+            
+            // Add focus effect to search box
+            const searchBox = document.getElementById('searchInput');
+            searchBox.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.02)';
+            });
+            
+            searchBox.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
